@@ -10,6 +10,8 @@ I am a passionate software engineer dedicated to building impactful web applicat
 
 ## 🛠️ Tech Stack
 
+<div align="center">
+
 ### 🚀 Languages & Frameworks
 ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
@@ -17,6 +19,7 @@ I am a passionate software engineer dedicated to building impactful web applicat
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![ASP.NET Core](https://img.shields.io/badge/asp.net_core-%23512BD4.svg?style=for-the-badge&logo=.net&logoColor=white)
 ![.NET 6](https://img.shields.io/badge/.NET_6-%23512BD4.svg?style=for-the-badge&logo=.net&logoColor=white)
+![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
 
 ### 💻 Web & Frontend
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
@@ -37,6 +40,8 @@ I am a passionate software engineer dedicated to building impactful web applicat
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+
+</div>
 
 ---
 
