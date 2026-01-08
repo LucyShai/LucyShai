@@ -94,8 +94,8 @@ A clean and modern user interface for user login and registration flows.
 
 ## 📫 Let's Connect
 
-<p align="left">
-  <a href="https://linkedin.com/in/lucy-mpho-44613b258" target="blank">
+<p align="center">
+  <a href="https://www.linkedin.com/in/lucy-mpho-44613b258" target="blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Lucy Mpho Shai LinkedIn" />
   </a>
   <a href="mailto:kgorutla9@gmail.com">
