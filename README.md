@@ -67,9 +67,7 @@ Designed for pet lovers who value care and aesthetic. Enhanced using **Swiper.js
 A TypeScript-based project focusing on AI solutions for home building and architectural visualization.
 - **Tech**: TypeScript
 
-### 🏥 [Atlegang HealthCare](https://github.com/LucyShai/Atlegang-HealthCare)
-> *Healthcare management solutions.*
-- **Tech**: C#
+
 
 ### 🏖️ [SheCode Unforgettable Vacation](https://github.com/LucyShai/Shecode-Unforgettable_Vacation_challenge)
 > *Vacation challenge submission.*
